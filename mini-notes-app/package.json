@@ -1,0 +1,14 @@
+{
+  "name": "mini-notes-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Mini Notes — Anna App with notes + summarize Executa tool.",
+  "scripts": {
+    "dev": "anna-app dev",
+    "validate": "anna-app validate --strict",
+    "fixture:verify": "anna-app fixture verify fixtures/*.jsonl"
+  },
+  "devDependencies": {
+    "@anna-ai/cli": "^0.1.9"
+  }
+}

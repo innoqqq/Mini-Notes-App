@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mini Notes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="shell__head">
+        <h1 class="brand">Mini Notes</h1>
+      </header>
+
+      <section class="card card--input">
+        <div class="input-row">
+          <input
+            id="note-input"
+            type="text"
+            maxlength="200"
+            placeholder="输入笔记内容..."
+            autocomplete="off"
+          />
+          <button class="btn btn--primary" id="add-btn" type="button">保存</button>
+        </div>
+      </section>
+
+      <section class="card card--list">
+        <header class="card__head">
+          <h2>笔记列表</h2>
+          <span id="note-count" class="muted">0 条笔记</span>
+        </header>
+        <ul class="notes-list" id="notes-list">
+          <li class="notes-list__empty">暂无笔记，请在上方输入并保存。</li>
+        </ul>
+      </section>
+
+      <section class="card card--summary">
+        <header class="card__head">
+          <h2>笔记总结</h2>
+          <button class="btn btn--accent" id="summarize-btn" type="button">Summarize</button>
+        </header>
+        <div class="summary-box" id="summary-box">
+          <p class="muted">点击 Summarize 按钮生成总结</p>
+        </div>
+      </section>
+
+      <footer class="shell__foot">
+        <span id="conn-status" class="dot dot--off" title="Disconnected"></span>
+        <span class="muted">Mini Notes App · v1.0.0</span>
+      </footer>
+    </main>
+
+    <script src="/static/anna-apps/_sdk/0.1.0/index.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

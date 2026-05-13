@@ -1,0 +1,13 @@
+[project]
+name = "notes-summarizer"
+version = "1.0.0"
+description = "Mini Notes App — Executa tool for summarizing notes"
+requires-python = ">=3.10"
+authors = [{ name = "Mini Notes App" }]
+
+[project.scripts]
+notes-summarizer = "notes_summarizer:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

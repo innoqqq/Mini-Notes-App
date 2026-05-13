@@ -1,0 +1,9 @@
+{
+  "slug": "mini-notes",
+  "name": "Mini Notes",
+  "tagline": "A minimal note-taking app with rule-based summarization.",
+  "description": "Mini Notes lets you quickly jot down tasks and ideas, then summarize them with a single click. The summarizer runs as a local Executa tool (Python, JSON-RPC over stdio) — no external API or LLM required.\n\n**What's inside**\n\n- A clean single-page UI for creating and viewing notes.\n- `notes-summarizer` — Executa stdio tool that categorizes and summarizes notes by keyword matching.",
+  "category": "productivity",
+  "homepage_url": "",
+  "pricing_model": "free"
+}

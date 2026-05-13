@@ -1,0 +1,4 @@
+{"role":"user","content":"我想记一些笔记然后总结"}
+{"role":"assistant","content":"好的，你可以在 Mini Notes 中输入笔记，然后点击 Summarize 按钮来生成总结。"}
+{"action":"tools.invoke","tool_id":"tool-mini-notes-summarizer-00000001","method":"summarize","args":{"notes":["修登录 bug","跟设计沟通需求","准备 workshop 提纲"]}}
+{"role":"tool_result","tool_id":"tool-mini-notes-summarizer-00000001","result":{"success":true,"data":{"summary":"当前共有 3 条待处理事项，主要集中在开发(1条)、协作(1条)、内容准备(1条)。","count":3,"categories":{"开发":1,"协作":1,"内容准备":1}},"tool":"summarize"}}
